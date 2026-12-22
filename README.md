@@ -75,4 +75,4 @@ TaskTracker/
 - Migrate JSON persistence to PostgreSQL using Spring Boot.
 
 
-project URL: https://github.com/VARSHADAMERA/java-task-tracker
+project URL: https://roadmap.sh/projects/task-tracker
